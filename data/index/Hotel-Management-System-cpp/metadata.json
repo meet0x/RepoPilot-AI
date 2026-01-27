@@ -1,0 +1,30 @@
+{
+  "name": "Hotel-Management-System-cpp",
+  "source": "github",
+  "url_or_path": "https://github.com/Meet6338-X/Hotel-Management-System-cpp.git",
+  "local_path": "data\\repos\\Hotel-Management-System-cpp",
+  "branch": "main",
+  "commit_hash": "8502e3bd",
+  "total_files": 2,
+  "indexed_files": 0,
+  "load_time": "2026-01-26T22:17:33.762325",
+  "files": [
+    {
+      "path": "HOTEL1.CPP",
+      "absolute_path": "data\\repos\\Hotel-Management-System-cpp\\HOTEL1.CPP",
+      "extension": ".cpp",
+      "size_bytes": 11396,
+      "language": "cpp",
+      "last_modified": "2026-01-26T22:17:33.607792"
+    },
+    {
+      "path": "README.md",
+      "absolute_path": "data\\repos\\Hotel-Management-System-cpp\\README.md",
+      "extension": ".md",
+      "size_bytes": 9673,
+      "language": "markdown",
+      "last_modified": "2026-01-26T22:17:33.608886"
+    }
+  ],
+  "last_updated": "2026-01-26T22:20:58.294575"
+}

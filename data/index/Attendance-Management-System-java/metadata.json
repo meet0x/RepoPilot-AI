@@ -1,0 +1,30 @@
+{
+  "name": "Attendance-Management-System-java",
+  "source": "github",
+  "url_or_path": "https://github.com/Meet6338-X/Attendance-Management-System-java.git",
+  "local_path": "data\\repos\\Attendance-Management-System-java",
+  "branch": "main",
+  "commit_hash": "2cf29149",
+  "total_files": 2,
+  "indexed_files": 0,
+  "load_time": "2026-01-26T22:34:53.847582",
+  "files": [
+    {
+      "path": "myMicrojava.java",
+      "absolute_path": "data\\repos\\Attendance-Management-System-java\\myMicrojava.java",
+      "extension": ".java",
+      "size_bytes": 12737,
+      "language": "java",
+      "last_modified": "2026-01-26T22:34:53.707659"
+    },
+    {
+      "path": "README.md",
+      "absolute_path": "data\\repos\\Attendance-Management-System-java\\README.md",
+      "extension": ".md",
+      "size_bytes": 9858,
+      "language": "markdown",
+      "last_modified": "2026-01-26T22:34:53.706925"
+    }
+  ],
+  "last_updated": "2026-01-26T22:34:54.852380"
+}
