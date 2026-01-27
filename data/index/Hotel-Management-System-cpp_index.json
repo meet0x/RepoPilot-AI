@@ -1,0 +1,48 @@
+{
+  "repo_name": "Hotel-Management-System-cpp",
+  "repo_path": "C:\\Users\\meetc\\Projects\\RepoPilot-AI\\data\\repos\\Hotel-Management-System-cpp",
+  "chunk_count": 3,
+  "chunks": [
+    {
+      "id": "5973d3a3a70d",
+      "file_path": "HOTEL1.CPP",
+      "language": "cpp",
+      "chunk_type": "module",
+      "name": "HOTEL1",
+      "content": "#include <iostream>\n#include <string.h>\n#include <conio.h>\nusing namespace std;\nint count = 0;\nclass Customer\n{  \npublic:\n    char name[100],address[100],phone[14],from_date[20],to_date[20];\n    float payment_advance;\n    int booking_id;\n};\nclass Room\n{\npublic:\n    char type,stype,ac;\n    int roomNumber,rent,status;\n    class Customer cust;\n    class Room addR(int);\n    void searchR(int);\n    void deleteR(int);\n    void displayR(Room);\n};\nclass Room rooms[50];\nRoom Room::addR(int rno)\n{\n    Room room1;\n    room1.roomNumber = rno;\n    cout<<\"\\n-------------------------------------------------------------\";\n    cout << \"\\nType AC/Non-AC (A/N) : \";\n    cin >> room1.ac;\n    cout << \"\\nType Comfort (S/N) : \";\n    cin >> room1.type;\n    cout << \"\\nType Size (B/S) : \";\n    cin >> room1.stype;\n    cout << \"\\nDaily Rent : \";\n    cin >> room1.rent;\n    room1.status = 0;\n    cout<<\"\\n-------------------------------------------------------------\";\n    cout << \"\\n Room Added Successfully!\";\n    cout<<\"\\n-------------------------------------------------------------\";\n    getch();\n    return room1;\n}\nvoid displayR(Room tempRoom)\n{\n    cout<<\"\\n-------------------------------------------------------------\";\n    cout << \"\\nRoom Number: \\t\" << tempRoom.roomNumber;  \n    cout << \"\\nType AC/Non-AC (A/N) \" << tempRoom.ac;  \n    cout << \"\\nType Comfort (S/N) \" << tempRoom.type;  \n    cout << \"\\nType Size (B/S) \" << tempRoom.stype;  \n    cout << \"\\nRent: \" << tempRoom.rent;  \n    cout<<\"\\n-------------------------------------------------------------\";\n}  \nvoid searchR(int rno)  \n{  \n    int i, found = 0;  \n    for (i = 0; i < count; i++)  \n    {  \n        if (rooms[i].roomNumber == rno) \n        {  \n            found = 1;  \n            break;  \n        }  \n    }  \n    if (found == 1)  \n    {  \n        cout<<\"\\n-------------------------------------------------------------\";\n        cout << \"Room Details\\n\"; \n        if (rooms[i].status == 1)  \n        {  \n            cout << \"\\nRoom is Res",
+      "start_line": 1,
+      "end_line": 377,
+      "docstring": null,
+      "imports": [],
+      "references": []
+    },
+    {
+      "id": "2d2f1a40d788",
+      "file_path": "README.md",
+      "language": "markdown",
+      "chunk_type": "doc",
+      "name": "README",
+      "content": "# Hotel-Management-System-cpp\nBest Hotel Management System using Simple C++\n\n\n<img src=\"https://github.com/Meet6338-X/Hotel-Management-System-cpp/blob/main/Screenshot%202024-02-04%20080140.png\">\n\n\n<h1 align=\"center\">Hi \ud83d\udc4b, I'm Meet Shah \u00d7\u035c \u00d7 \ud83d\ude19\ud83e\udd1e\ud83d\ude0f\ud83d\ude0f\ud83d\ude0f</h1>\n<h3 align=\"center\">I am Programmer who loves coding and have Fun.</h3>\n<p align=\"left\"> <img src=\"https://komarev.com/ghpvc/?username=meet6338-x&label=Profile%20views&color=0e75b6&style=flat\" alt=\"meet6338-x\" /> </p>\n\n<p align=\"left\"> <a href=\"https://github.com/ryo-ma/github-profile-trophy\"><img src=\"https://github-profile-trophy.vercel.app/?username=meet6338-x\" alt=\"meet6338-x\" /></a> </p>\n\n<p align=\"left\"> <a href=\"https://twitter.com/@meet_644\" target=\"blank\"><img src=\"https://img.shields.io/twitter/follow/@meet_644?logo=twitter&style=for-the-badge\" alt=\"@meet_644\" /></a> </p>\n\n- \ud83d\udd2d I\u2019m currently working on **Developing Skills**\n\n- \ud83c\udf31 I\u2019m currently learning **Web D, full stack and android D**\n\n- \ud83d\udc6f I\u2019m looking to collaborate on **Github and make new connection**\n\n- \ud83e\udd1d I\u2019m looking for help with **programmer friends**\n\n- \ud83d\udceb How to reach me **Shahmeet644@gmail.com**\n\n<h3 align=\"left\">Connect with me:</h3>\n<p align=\"left\">\n<a href=\"https://codepen.io/meetshah644-x\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg\" alt=\"meetshah644-x\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://dev.to/meet644-x\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg\" alt=\"meet644-x\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://twitter.com/@meet_644\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg\" alt=\"@meet_644\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://linkedin.com/in/meet-shah-co\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg\" alt=\"meet-shah-co\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://stackoverflow.com/users/user:21412875\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg\" alt=\"user:21412875\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://codesandbox.com/shahmeet644-x\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg\" alt=\"shahmeet644-x\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://www.codechef.com/users/shahmeet644\" target=\"blank\"><img align=\"center\" src=\"https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg\" alt=\"shahmeet644\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://www.hackerrank.com/@shahmeet644\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg\" alt=\"@shahmeet644\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://www.leetcode.com/shahmeet644\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg\" alt=\"shahmeet644\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://www.hackerearth.com/@shahmeet644\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg\" alt=\"@shahmeet644\" height=\"30\" width=\"40\" /></a>\n<a href=\"https://auth.geeksforgeeks.org/user/shahmecou4\" target=\"blank\"><img align=\"center\" src=\"https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg\" alt=\"shahmecou4\" height=\"30\" width=\"40\" /></",
+      "start_line": 1,
+      "end_line": 58,
+      "docstring": null,
+      "imports": [],
+      "references": [
+        "Hotel-Management-System-cpp"
+      ]
+    },
+    {
+      "id": "54d8310fbc46",
+      "file_path": "<repository>",
+      "language": "text",
+      "chunk_type": "structure",
+      "name": "Folder Structure",
+      "content": "Repository Structure:\n\u251c\u2500\u2500 HOTEL1.CPP\n\u251c\u2500\u2500 README.md\n\u251c\u2500\u2500 Screenshot 2024-02-04 080140.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080157.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080255.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080327.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080501.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080529.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080556.png\n\u251c\u2500\u2500 Screenshot 2024-02-04 080652.png\n\u2514\u2500\u2500 Screenshot 2024-02-04 080724.png",
+      "start_line": 1,
+      "end_line": 11,
+      "docstring": null,
+      "imports": [],
+      "references": []
+    }
+  ]
+}

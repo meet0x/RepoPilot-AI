@@ -23,8 +23,12 @@ st.set_page_config(
     }
 )
 
-# Inject custom CSS
-inject_custom_css()
+# Initialize theme
+if "app_theme" not in st.session_state:
+    st.session_state.app_theme = "dark"
+
+# Inject custom CSS with theme
+inject_custom_css(st.session_state.app_theme)
 
 
 def init_session_state():
@@ -186,6 +190,50 @@ def main():
         """, unsafe_allow_html=True)
         if st.button("Search Code", key="search_btn", use_container_width=True):
             st.switch_page("pages/4_search.py")
+    
+    st.markdown("<br>", unsafe_allow_html=True)
+    
+    # Advanced Features Section
+    st.markdown("### 🚀 Advanced Capabilities")
+    
+    col1, col2 = st.columns(2)
+    
+    with col1:
+        # Rainbow gradient for ROYGBIV theme
+        gradient = "linear-gradient(135deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3)" if st.session_state.app_theme == "roygbiv" else "var(--gradient-primary)"
+        
+        st.markdown(f"""
+            <div class="feature-card animate-fade-in" style="text-align: center; min-height: 180px;">
+                <div style="
+                    font-size: 2.5rem;
+                    background: {gradient};
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    margin-bottom: 0.75rem;
+                ">🚀</div>
+                <h3 style="margin: 0 0 0.5rem 0;">Advanced Features</h3>
+                <p style="font-size: 0.9rem; margin: 0;">
+                    Query decomposition, pattern analysis, aligned code generation, PyTest generation, and more
+                </p>
+            </div>
+        """, unsafe_allow_html=True)
+        if st.button("🚀 Explore Features", key="adv_btn", use_container_width=True, type="primary"):
+            st.switch_page("pages/7_advanced_features.py")
+    
+    with col2:
+        st.markdown("""
+            <div class="glass-card animate-fade-in" style="padding: 1.5rem;">
+                <h4 style="margin-top: 0;">🎯 6 Advanced RAG Features</h4>
+                <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-secondary);">
+                    <li>📚 Repository-aware Q&A</li>
+                    <li>🔀 Automatic Query Decomposition</li>
+                    <li>⚡ Pattern-aligned Code Generation</li>
+                    <li>🧪 PyTest Generation</li>
+                    <li>🔍 Pattern Consistency Analysis</li>
+                    <li>🛡️ Safe Refusal / Hallucination Control</li>
+                </ul>
+            </div>
+        """, unsafe_allow_html=True)
     
     st.markdown("<br>", unsafe_allow_html=True)
     

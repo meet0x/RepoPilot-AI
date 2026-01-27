@@ -1,1 +1,16 @@
-{}
+{
+  "Hotel-Management-System-cpp": {
+    "name": "Hotel-Management-System-cpp",
+    "url": "https://github.com/Meet6338-X/Hotel-Management-System-cpp",
+    "local_path": "C:\\Users\\meetc\\Projects\\RepoPilot-AI\\data\\repos\\Hotel-Management-System-cpp",
+    "cloned_at": "2026-01-27T23:10:51.196656",
+    "branch": "main",
+    "file_count": 11,
+    "total_size": 237364,
+    "languages": {
+      "C++": 1,
+      "Markdown": 1
+    },
+    "last_accessed": "2026-01-27T23:14:37.013493"
+  }
+}

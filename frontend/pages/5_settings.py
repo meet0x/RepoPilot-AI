@@ -18,7 +18,11 @@ st.set_page_config(
     layout="wide",
 )
 
-inject_custom_css()
+# Initialize theme
+if "app_theme" not in st.session_state:
+    st.session_state.app_theme = "dark"
+
+inject_custom_css(st.session_state.app_theme)
 
 
 def render_api_settings():
@@ -109,26 +113,82 @@ def render_appearance_settings():
     """Render appearance settings."""
     st.markdown("## 🎨 Appearance")
     
-    col1, col2 = st.columns(2)
+    # Import theme definitions
+    from frontend.static.styles import THEMES, get_theme_icon
     
-    with col1:
-        theme = st.selectbox(
-            "Theme",
-            options=["Dark", "Light (Coming Soon)"],
-            index=0
-        )
-    
-    with col2:
-        accent = st.color_picker("Accent Color", "#6366f1")
+    # Initialize theme in session state
+    if "app_theme" not in st.session_state:
+        st.session_state.app_theme = "dark"
     
     st.markdown("""
-        <div class="glass-card">
+        <div class="glass-card" style="margin-bottom: 1.5rem;">
+            <h4 style="margin-top: 0;">🎨 Theme Selection</h4>
             <p style="color: var(--text-muted);">
-                Theme customization is coming in a future update.
-                Currently, RepoPilot uses a premium dark theme.
+                Choose your preferred visual theme. Changes apply instantly.
             </p>
         </div>
     """, unsafe_allow_html=True)
+    
+    # Theme cards
+    cols = st.columns(3)
+    
+    for i, (theme_key, theme_data) in enumerate(THEMES.items()):
+        with cols[i]:
+            is_selected = st.session_state.app_theme == theme_key
+            border_style = "border: 2px solid var(--accent-primary);" if is_selected else ""
+            
+            st.markdown(f"""
+                <div class="glass-card" style="text-align: center; min-height: 140px; {border_style}">
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">
+                        {theme_data['icon']}
+                    </div>
+                    <div style="font-weight: 600; color: var(--text-primary);">
+                        {theme_data['name']}
+                    </div>
+                    {'<div style="color: var(--accent-primary); font-size: 0.8rem; margin-top: 0.25rem;">✓ Active</div>' if is_selected else ''}
+                </div>
+            """, unsafe_allow_html=True)
+            
+            if st.button(
+                "Selected" if is_selected else "Select", 
+                key=f"theme_{theme_key}",
+                use_container_width=True,
+                type="primary" if is_selected else "secondary"
+            ):
+                st.session_state.app_theme = theme_key
+                st.rerun()
+    
+    st.markdown("<br>", unsafe_allow_html=True)
+    
+    # ROYGBIV info
+    if st.session_state.app_theme == "roygbiv":
+        st.markdown("""
+            <div class="glass-card rainbow-border">
+                <h4 style="margin-top: 0;">🌈 ROYGBIV Rainbow Theme</h4>
+                <p style="color: var(--text-secondary); margin: 0;">
+                    <strong>R</strong>ed • <strong>O</strong>range • <strong>Y</strong>ellow • 
+                    <strong>G</strong>reen • <strong>B</strong>lue • <strong>I</strong>ndigo • <strong>V</strong>iolet
+                </p>
+                <p style="color: var(--text-muted); margin-top: 0.5rem; margin-bottom: 0;">
+                    Features animated rainbow borders and gradient accents throughout the interface.
+                </p>
+            </div>
+        """, unsafe_allow_html=True)
+    
+    st.markdown("<br>", unsafe_allow_html=True)
+    
+    # Additional appearance settings
+    col1, col2 = st.columns(2)
+    
+    with col1:
+        accent = st.color_picker("Custom Accent Color (coming soon)", "#6366f1", disabled=True)
+    
+    with col2:
+        font_size = st.selectbox(
+            "Font Size (coming soon)",
+            ["Default", "Large", "Extra Large"],
+            disabled=True
+        )
 
 
 def render_data_settings():
